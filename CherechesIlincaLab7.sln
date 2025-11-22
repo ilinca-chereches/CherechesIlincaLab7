@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CherechesIlincaLab7", "CherechesIlincaLab7.csproj", "{36CF4FE0-3080-4D4A-A6E2-BAC82D4E23CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36CF4FE0-3080-4D4A-A6E2-BAC82D4E23CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36CF4FE0-3080-4D4A-A6E2-BAC82D4E23CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36CF4FE0-3080-4D4A-A6E2-BAC82D4E23CA}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{36CF4FE0-3080-4D4A-A6E2-BAC82D4E23CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36CF4FE0-3080-4D4A-A6E2-BAC82D4E23CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36CF4FE0-3080-4D4A-A6E2-BAC82D4E23CA}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B2348E6A-4AB0-4D45-9446-37BD76906811}
+	EndGlobalSection
+EndGlobal
